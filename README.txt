@@ -1,38 +1,29 @@
-# Project Title
+# NodesEdges
 
 
-Short one-line summary of what the project does.
+C# Implementation of Nodes and Edges to make a graph that uses weights and undirectional relationships.
 
 
 ## Description
-Write 2–4 sentences explaining what the project does and why.
-
+This project was made to visualize how to handle graphs and how to integrate them into C#.
 
 ## Features
-- Feature A
-- Feature B
+- Nodes Class
+- Edges Class
+- Custom Sorting
 
 
 ## Technologies
-- Language / Framework: e.g. Python 3.11, Node 18, .NET 8
-- Libraries: list any major ones
+- Language / Framework: C#
 
 
 ## How to run (local)
-1. Clone: `git clone https://github.com/YOURUSERNAME/REPO-NAME.git`
-2. Navigate: `cd REPO-NAME`
+1. Clone: `git clone https://github.com/Sxoony/NodesEdges.git`
+2. Navigate: `cd NodesEdges`
 3. Setup:
-- `pip install -r requirements.txt` (Python)
-- `npm install` (Node)
 - Open in Visual Studio (C#)
-4. Run:
-- `python main.py` / `node index.js`
-
-
-## Notes / TODO
-- Add feature X
-- Improve UI
+4. Run
 
 
 ## Author
-Your Name
+Zamir Kruger
